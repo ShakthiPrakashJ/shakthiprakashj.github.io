@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shakthi Prakash Jayashankar — AI &amp; Robotics Engineer</title>
+  <meta name="description" content="Portfolio of Shakthi Prakash Jayashankar — Master of Artificial Intelligence (RMIT University). Deep learning, autonomous robotics, multi-agent LLM systems." />
+  <meta property="og:title" content="Shakthi Prakash Jayashankar — AI & Robotics Engineer" />
+  <meta property="og:description" content="Deep learning, autonomous robotics, and multi-agent AI systems. Master of AI @ RMIT University, Melbourne." />
+  <meta property="og:image" content="assets/profile.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav-logo mono">&lt;SPJ /&gt;</a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#research">Research</a>
+      <a href="#awards">Awards</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-sm btn-outline" href="https://github.com/ShakthiPrakashJ" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+    </div>
+    <button class="nav-burger" id="nav-burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="hero-kicker mono reveal">Hi, my name is</p>
+          <h1 class="hero-name reveal d1">Shakthi Prakash<br /><span class="gradient-text">Jayashankar</span></h1>
+          <h2 class="hero-role reveal d2">I build <span class="typed mono" id="typed"></span><span class="typed-caret mono">|</span></h2>
+          <p class="hero-tagline reveal d3">
+            Master of Artificial Intelligence @ <strong>RMIT University, Melbourne</strong>.
+            I take AI out of the notebook — into deep learning pipelines, multi-agent LLM
+            systems, and real-world applications, all through rigorous, honest evaluation.
+          </p>
+          <div class="hero-cta reveal d4">
+            <a href="#projects" class="btn btn-primary">Explore my work</a>
+            <a href="https://www.linkedin.com/in/shakthiprakashj/" target="_blank" rel="noopener" class="btn btn-outline">
+              <span class="li-badge"><svg viewBox="0 0 24 24" width="13" height="13" fill="#ffffff"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></span>
+              LinkedIn
+            </a>
+          </div>
+          <div class="hero-stats reveal d5">
+            <div class="stat"><span class="stat-num gradient-text" data-count="12">0</span><span class="stat-label">AI &amp; ML projects</span></div>
+            <div class="stat"><span class="stat-num gradient-text" data-count="2">0</span><span class="stat-label">Conference publications</span></div>
+            <div class="stat"><span class="stat-num gradient-text" data-count="2">0</span><span class="stat-label">Issued patents</span></div>
+            <div class="stat"><span class="stat-num gradient-text" data-count="60" data-suffix="k+">0</span><span class="stat-label">Training samples modelled</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal d3">
+          <div class="portrait-wrap">
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <div class="portrait-orbit" aria-hidden="true">
+              <span class="orbit-chip mono">ROS 2</span>
+              <span class="orbit-chip mono">TensorFlow</span>
+              <span class="orbit-chip mono">LLMs</span>
+            </div>
+            <img src="assets/profile.jpg" alt="Portrait of Shakthi Prakash Jayashankar" class="portrait" />
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About"><span class="mouse"><span class="wheel"></span></span></a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <h2 class="section-title reveal"><span class="section-index mono">01.</span> About Me</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm deeply passionate about <strong>Artificial Intelligence, Robotics, and Automation</strong> —
+            constantly exploring how AI can power intelligent systems in the real world. My work spans
+            the full spectrum: convolutional networks reading histopathology slides, multimodal models
+            reasoning over images and language, autonomous robots exploring unmapped arenas, and
+            multi-agent LLM systems answering banking queries entirely on local infrastructure.
+          </p>
+          <p>
+            What sets my projects apart is <strong>rigour</strong> — patient-stratified evaluation for medical
+            models, 24 logged hardware runs for robots, external-dataset generalisation tests — and
+            <strong>honesty</strong> about what works, what broke, and why.
+          </p>
+          <p>
+            Beyond the code, I've published at <strong>IEEE and Springer</strong> conferences, hold
+            <strong>two issued patents</strong>, completed a WIL placement at <strong>Search Sensei</strong>
+            building local multi-agent RAG systems, and worked hands-on with everything from ABB
+            industrial robots to Arduino-powered self-balancing bots.
+          </p>
+        </div>
+        <div class="about-cards">
+          <div class="glass-card reveal d1">
+            <div class="card-icon">🎓</div>
+            <h3>Master of AI</h3>
+            <p>RMIT University, Melbourne<br />2024 – 2026</p>
+          </div>
+          <div class="glass-card reveal d2">
+            <div class="card-icon">🤖</div>
+            <h3>Robots + Models</h3>
+            <p>From ROS 2 on physical hardware to deep nets on GPUs</p>
+          </div>
+          <div class="glass-card reveal d3">
+            <div class="card-icon">📍</div>
+            <h3>Melbourne, AU</h3>
+            <p>Open to AI / ML / Robotics opportunities</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <h2 class="section-title reveal"><span class="section-index mono">02.</span> Skills &amp; Tools</h2>
+      <div class="skills-grid">
+        <div class="skill-group glass-card reveal">
+          <h3><span class="skill-dot" style="--c:#22d3ee"></span> Languages</h3>
+          <div class="chips">
+            <span class="chip">Python</span><span class="chip">C++</span><span class="chip">Java</span>
+            <span class="chip">R</span><span class="chip">Lua</span><span class="chip">SQL</span>
+          </div>
+        </div>
+        <div class="skill-group glass-card reveal d1">
+          <h3><span class="skill-dot" style="--c:#8b5cf6"></span> AI / Machine Learning</h3>
+          <div class="chips">
+            <span class="chip">TensorFlow / Keras</span><span class="chip">scikit-learn</span>
+            <span class="chip">CNNs</span><span class="chip">Multi-task Learning</span>
+            <span class="chip">Multimodal Fusion</span><span class="chip">NLP</span>
+            <span class="chip">Object Detection</span><span class="chip">Face Recognition</span>
+            <span class="chip">GLMs</span><span class="chip">Word2Vec</span>
+          </div>
+        </div>
+        <div class="skill-group glass-card reveal d2">
+          <h3><span class="skill-dot" style="--c:#ec4899"></span> GenAI &amp; Agents</h3>
+          <div class="chips">
+            <span class="chip">LangChain</span><span class="chip">Multi-Agent Systems</span>
+            <span class="chip">RAG</span><span class="chip">LLM Orchestration</span>
+            <span class="chip">Ollama</span><span class="chip">Open-source LLMs</span>
+            <span class="chip">Prompt Engineering</span><span class="chip">Local Inference</span>
+          </div>
+        </div>
+        <div class="skill-group glass-card reveal d3">
+          <h3><span class="skill-dot" style="--c:#34d399"></span> Robotics &amp; Embedded</h3>
+          <div class="chips">
+            <span class="chip">ROS 2 Humble</span><span class="chip">SLAM</span><span class="chip">Nav2</span>
+            <span class="chip">Sensor Fusion</span><span class="chip">Computer Vision</span>
+            <span class="chip">Embedded Systems</span><span class="chip">ABB RobotStudio</span>
+            <span class="chip">CoppeliaSim</span><span class="chip">Arduino</span><span class="chip">Fusion 360</span>
+          </div>
+        </div>
+        <div class="skill-group glass-card reveal d4">
+          <h3><span class="skill-dot" style="--c:#fbbf24"></span> Data &amp; Cloud</h3>
+          <div class="chips">
+            <span class="chip">pandas / NumPy</span><span class="chip">OpenCV</span>
+            <span class="chip">Jupyter</span><span class="chip">AWS SageMaker</span>
+            <span class="chip">Flask</span><span class="chip">R Shiny</span><span class="chip">Git</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <h2 class="section-title reveal"><span class="section-index mono">03.</span> Featured Projects</h2>
+      <p class="section-sub reveal">GitHub repositories and applied robotics projects — each card links to the full repo or my LinkedIn project write-up.</p>
+
+      <div class="filter-bar reveal" id="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="robotics">Robotics</button>
+        <button class="filter-btn" data-filter="deep-learning">Deep Learning</button>
+        <button class="filter-btn" data-filter="genai">GenAI / Agents</button>
+        <button class="filter-btn" data-filter="ml-nlp">ML / NLP</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+
+        <article class="project-card glass-card reveal" data-cat="genai" data-repo="Multi-Agentic-AI-Chatbot">
+          <div class="project-top">
+            <span class="project-emoji">🏦</span>
+            <div class="project-links">
+              <span class="star-badge mono" data-stars>★ —</span>
+              <a href="https://github.com/ShakthiPrakashJ/Multi-Agentic-AI-Chatbot" target="_blank" rel="noopener" aria-label="View repository"><svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+            </div>
+          </div>
+          <h3 class="project-title">Multi-Agent Banking Chatbot with RAG</h3>
+          <p class="project-desc">
+            Built during my <strong>WIL placement at Search Sensei</strong>: a conversational assistant
+            scoped around NAB banking products. An orchestrator routes each query — keyword-first,
+            LLM fallback — to a specialist agent (Support, Product, Service, General), each retrieving
+            from its own <strong>FAISS index</strong>. Local RAG end-to-end: MiniLM embeddings, Gemma via
+            Ollama, <strong>no cloud LLM at inference</strong>, in a Streamlit UI with per-answer timing.
+          </p>
+          <div class="project-metric mono">🔒 7–15 s answers on a mid-range laptop · FAISS + Ollama RAG</div>
+          <div class="chips">
+            <span class="chip">LangChain</span><span class="chip">RAG</span><span class="chip">FAISS</span><span class="chip">Ollama</span><span class="chip">Streamlit</span><span class="chip">Multi-Agent</span>
+          </div>
+          <a class="repo-link" href="https://github.com/ShakthiPrakashJ/Multi-Agentic-AI-Chatbot" target="_blank" rel="noopener"><span class="beacon"></span>View on GitHub <span class="arrow">→</span></a>
+        </article>
+
+        <article class="project-card glass-card reveal d1" data-cat="robotics" data-repo="Autonomous-Package-Pickup-and-Delivery-on-ROSBot-3-Pro">
+          <div class="project-top">
+            <span class="project-emoji">📦</span>
+            <div class="project-links">
+              <span class="star-badge mono" data-stars>★ —</span>
+              <a href="https://github.com/ShakthiPrakashJ/Autonomous-Package-Pickup-and-Delivery-on-ROSBot-3-Pro" target="_blank" rel="noopener" aria-label="View repository"><svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+            </div>
+          </div>
+          <h3 class="project-title">Autonomous Package Pickup &amp; Delivery — ROSBot 3 Pro</h3>
+          <p class="project-desc">
+            Fully onboard <strong>ROS 2 Humble</strong> stack: explores an unknown arena with no pre-built map,
+            recognises ArUco pickup/delivery markers, and drives a rigid pointer into physical contact
+            to complete multi-package missions. Subsumption control at 10 Hz, camera–lidar fused marker
+            poses, live R Shiny mission dashboard.
+          </p>
+          <div class="project-metric mono">✅ 5 pickups / 4 deliveries in one 15-min mission · 24 hardware runs</div>
+          <div class="chips">
+            <span class="chip">ROS 2</span><span class="chip">Python</span><span class="chip">Computer Vision</span><span class="chip">SLAM</span><span class="chip">R Shiny</span>
+          </div>
+          <a class="repo-link" href="https://github.com/ShakthiPrakashJ/Autonomous-Package-Pickup-and-Delivery-on-ROSBot-3-Pro" target="_blank" rel="noopener"><span class="beacon"></span>View on GitHub <span class="arrow">→</span></a>
+        </article>
+
+        <article class="project-card glass-card reveal d2" data-cat="robotics" data-repo="Autonomous-Search-Hazard-Localisation-and-Return-to-Home-on-ROSbot-Pro-3">
+          <div class="project-top">
+            <span class="project-emoji">☣️</span>
+            <div class="project-links">
+              <span class="star-badge mono" data-stars>★ —</span>
+              <a href="https://github.com/ShakthiPrakashJ/Autonomous-Search-Hazard-Localisation-and-Return-to-Home-on-ROSbot-Pro-3" target="_blank" rel="noopener" aria-label="View repository"><svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+            </div>
+          </div>
+          <h3 class="project-title">Autonomous Search, Hazard Localisation &amp; Return-to-Home</h3>
+          <p class="project-desc">
+            Search-and-rescue loop on the <strong>Husarion ROSbot Pro 3</strong>: hybrid frontier exploration
+            (reactive driver + Nav2 fallback), UN/GHS hazard placard recognition with
+            <strong>camera–lidar fusion</strong> into the map frame, and a recorded-trail reverse-path
+            return that never cuts through unknown space.
+          </p>
+          <div class="project-metric mono">🗺️ Map-free start · hazards confirmed on /hazards · home within 35 cm</div>
+          <div class="chips">
+            <span class="chip">ROS 2</span><span class="chip">Nav2</span><span class="chip">slam_toolbox</span><span class="chip">Sensor Fusion</span><span class="chip">tf2</span>
+          </div>
+          <a class="repo-link" href="https://github.com/ShakthiPrakashJ/Autonomous-Search-Hazard-Localisation-and-Return-to-Home-on-ROSbot-Pro-3" target="_blank" rel="noopener"><span class="beacon"></span>View on GitHub <span class="arrow">→</span></a>
+        </article>
+
+        <article class="project-card glass-card reveal" data-cat="deep-learning" data-repo="Deep-Learning-for-Colon-Histopathology">
+          <div class="project-top">
+            <span class="project-emoji">🔬</span>
+            <div class="project-links">
+              <span class="star-badge mono" data-stars>★ —</span>
+              <a href="https://github.com/ShakthiPrakashJ/Deep-Learning-for-Colon-Histopathology" target="_blank" rel="noopener" aria-label="View repository"><svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+            </div>
+          </div>
+          <h3 class="project-title">Deep Learning for Colon Histopathology</h3>
+          <p class="project-desc">
+            Patient-stratified CNN pipeline reading a single <strong>27×27 H&amp;E patch</strong> and predicting
+            two clinical targets: cancer status and cell morphology. Semi-supervised pretraining on
+            extra binary labels across 99 patients / 20,280 patches, evaluated with strictly
+            patient-disjoint splits.
+          </p>
+          <div class="project-metric mono">🎯 83.9% cancer accuracy · 88% cancerous recall · AUC 0.93</div>
+          <div class="chips">
+            <span class="chip">TensorFlow</span><span class="chip">CNN</span><span class="chip">Medical Imaging</span><span class="chip">Semi-supervised</span>
+          </div>
+          <a class="repo-link" href="https://github.com/ShakthiPrakashJ/Deep-Learning-for-Colon-Histopathology" target="_blank" rel="noopener"><span class="beacon"></span>View on GitHub <span class="arrow">→</span></a>
+        </article>
+
+        <article class="project-card glass-card reveal d1" data-cat="deep-learning" data-repo="Multi-Task-Deep-Learning-for-White-Blood-Cell-Classification">
+          <div class="project-top">
+            <span class="project-emoji">🩸</span>
+            <div class="project-links">
+              <span class="star-badge mono" data-stars>★ —</span>
+              <a href="https://github.com/ShakthiPrakashJ/Multi-Task-Deep-Learning-for-White-Blood-Cell-Classification" target="_blank" rel="noopener" aria-label="View repository"><svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+            </div>
+          </div>
+          <h3 class="project-title">Multi-Task Deep Learning for WBC Classification</h3>
+          <p class="project-desc">
+            One CNN, <strong>four simultaneous predictions</strong>: white-blood-cell type plus cell shape,
+            nucleus shape, and cytoplasm vacuoles from microscopy images. A shared backbone with
+            task-specific heads outperformed four separate single-task models on the hardest targets.
+            Trained on AWS SageMaker.
+          </p>
+          <div class="project-metric mono">🎯 ~90% cell-type accuracy · 4 tasks, 1 backbone</div>
+          <div class="chips">
+            <span class="chip">TensorFlow</span><span class="chip">Multi-Task</span><span class="chip">AWS SageMaker</span><span class="chip">OpenCV</span>
+          </div>
+          <a class="repo-link" href="https://github.com/ShakthiPrakashJ/Multi-Task-Deep-Learning-for-White-Blood-Cell-Classification" target="_blank" rel="noopener"><span class="beacon"></span>View on GitHub <span class="arrow">→</span></a>
+        </article>
+
+        <article class="project-card glass-card reveal d2" data-cat="deep-learning" data-repo="Multimodal-Deep-Learning-for-Visual-Entailment">
+          <div class="project-top">
+            <span class="project-emoji">🖼️</span>
+            <div class="project-links">
+              <span class="star-badge mono" data-stars>★ —</span>
+              <a href="https://github.com/ShakthiPrakashJ/Multimodal-Deep-Learning-for-Visual-Entailment" target="_blank" rel="noopener" aria-label="View repository"><svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+            </div>
+          </div>
+          <h3 class="project-title">Multimodal Deep Learning for Visual Entailment</h3>
+          <p class="project-desc">
+            Does this sentence match this image? A jointly trained fusion of a pretrained
+            <strong>EfficientNet-B3</strong> vision backbone and an <strong>LSTM</strong> text encoder decides
+            entailment vs contradiction over 39k image–hypothesis pairs — and holds up on the external
+            COREVQA dataset with only ~1.3 F1 points of drop.
+          </p>
+          <div class="project-metric mono">🎯 AUC 0.82 · macro-F1 0.7375 · generalises to unseen data</div>
+          <div class="chips">
+            <span class="chip">Keras / KerasHub</span><span class="chip">Multimodal</span><span class="chip">EfficientNet</span><span class="chip">LSTM</span>
+          </div>
+          <a class="repo-link" href="https://github.com/ShakthiPrakashJ/Multimodal-Deep-Learning-for-Visual-Entailment" target="_blank" rel="noopener"><span class="beacon"></span>View on GitHub <span class="arrow">→</span></a>
+        </article>
+
+        <article class="project-card glass-card reveal" data-cat="ml-nlp" data-repo="Natural-Language-Processing-for-Fashion-Review-Classification">
+          <div class="project-top">
+            <span class="project-emoji">🛍️</span>
+            <div class="project-links">
+              <span class="star-badge mono" data-stars>★ —</span>
+              <a href="https://github.com/ShakthiPrakashJ/Natural-Language-Processing-for-Fashion-Review-Classification" target="_blank" rel="noopener" aria-label="View repository"><svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+            </div>
+          </div>
+          <h3 class="project-title">NLP for Fashion Review Classification</h3>
+          <p class="project-desc">
+            End-to-end NLP pipeline turning free-text clothing reviews into recommend / not-recommend
+            predictions — comparing Bag-of-Words, Word2Vec, and TF-IDF-weighted embeddings — then
+            deployed <strong>live inside a Flask storefront</strong> where shoppers get a suggested label
+            as they write.
+          </p>
+          <div class="project-metric mono">🎯 88.9% five-fold CV accuracy · live in-app predictions</div>
+          <div class="chips">
+            <span class="chip">NLTK</span><span class="chip">Gensim</span><span class="chip">scikit-learn</span><span class="chip">Flask</span>
+          </div>
+          <a class="repo-link" href="https://github.com/ShakthiPrakashJ/Natural-Language-Processing-for-Fashion-Review-Classification" target="_blank" rel="noopener"><span class="beacon"></span>View on GitHub <span class="arrow">→</span></a>
+        </article>
+
+        <article class="project-card glass-card reveal d1" data-cat="ml-nlp" data-repo="Chatbot-System-Performance-Prediction-with-Generalized-Linear-Models">
+          <div class="project-top">
+            <span class="project-emoji">📈</span>
+            <div class="project-links">
+              <span class="star-badge mono" data-stars>★ —</span>
+              <a href="https://github.com/ShakthiPrakashJ/Chatbot-System-Performance-Prediction-with-Generalized-Linear-Models" target="_blank" rel="noopener" aria-label="View repository"><svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+            </div>
+          </div>
+          <h3 class="project-title">Chatbot Performance Prediction with GLMs</h3>
+          <p class="project-desc">
+            Dual-target regression predicting chatbot <strong>capacity</strong> (Gaussian-style GLM) and
+            <strong>case volume</strong> (Poisson GLM) from 23 operational features. Degree-2 polynomial
+            Lasso captures non-linear interactions while L1 keeps the 173-column one-hot design
+            matrix sparse and stable.
+          </p>
+          <div class="project-metric mono">🎯 R² 0.91 capacity · R² 0.89 case count</div>
+          <div class="chips">
+            <span class="chip">scikit-learn</span><span class="chip">GLM / Poisson</span><span class="chip">Lasso</span><span class="chip">Feature Engineering</span>
+          </div>
+          <a class="repo-link" href="https://github.com/ShakthiPrakashJ/Chatbot-System-Performance-Prediction-with-Generalized-Linear-Models" target="_blank" rel="noopener"><span class="beacon"></span>View on GitHub <span class="arrow">→</span></a>
+        </article>
+
+        <article class="project-card glass-card reveal d2" data-cat="robotics">
+          <div class="project-top">
+            <span class="project-emoji">🦾</span>
+            <div class="project-links"><span class="src-badge mono">LinkedIn</span></div>
+          </div>
+          <h3 class="project-title">Machine Vision Assisted Humanoid Robot</h3>
+          <p class="project-desc">
+            Programmed an existing humanoid robot to pick and place objects by <strong>colour</strong>
+            from one point to another — a small-scale <strong>AS/RS</strong> (Automated Storage and
+            Retrieval System) using machine vision techniques for object identification.
+          </p>
+          <div class="project-metric mono">Jun 2023 – Apr 2024 · Easwari Engineering College</div>
+          <div class="chips">
+            <span class="chip">Machine Vision</span><span class="chip">Robotics</span><span class="chip">AS/RS</span><span class="chip">Pick &amp; Place</span>
+          </div>
+          <a class="repo-link repo-link-li" href="https://www.linkedin.com/in/shakthiprakashj/details/projects/" target="_blank" rel="noopener"><span class="beacon"></span>View on LinkedIn <span class="arrow">→</span></a>
+        </article>
+
+        <article class="project-card glass-card reveal" data-cat="deep-learning">
+          <div class="project-top">
+            <span class="project-emoji">✍️</span>
+            <div class="project-links"><span class="src-badge mono">LinkedIn</span></div>
+          </div>
+          <h3 class="project-title">Signature Verification Using Python Programming</h3>
+          <p class="project-desc">
+            GUI program for verifying <strong>e-signatures</strong> in online banking workflows.
+            Compares two signatures to detect forgery and confirm authenticity — built during my
+            Tech Mahindra internship for <strong>SBI Internet Banking</strong> fraud prevention.
+          </p>
+          <div class="project-metric mono">Jan 2023 · Tech Mahindra Ltd · SBI INB</div>
+          <div class="chips">
+            <span class="chip">Python</span><span class="chip">OpenCV</span><span class="chip">Computer Vision</span><span class="chip">GUI</span>
+          </div>
+          <a class="repo-link repo-link-li" href="https://www.linkedin.com/in/shakthiprakashj/details/projects/" target="_blank" rel="noopener"><span class="beacon"></span>View on LinkedIn <span class="arrow">→</span></a>
+        </article>
+
+        <article class="project-card glass-card reveal d1" data-cat="robotics">
+          <div class="project-top">
+            <span class="project-emoji">⚖️</span>
+            <div class="project-links"><span class="src-badge mono">LinkedIn</span></div>
+          </div>
+          <h3 class="project-title">Self-Balancing Robot</h3>
+          <p class="project-desc">
+            Two-wheeled mobile robot that balances on its own using <strong>PID control</strong> through
+            a Bluetooth mobile app. An <strong>MPU6050</strong> tracks orientation, displacement, and
+            velocity — also the subject of my Scopus-indexed IEEE AICERA paper.
+          </p>
+          <div class="project-metric mono">Jun 2022 – Nov 2022 · Easwari Engineering College</div>
+          <div class="chips">
+            <span class="chip">PID Control</span><span class="chip">Arduino</span><span class="chip">Bluetooth</span><span class="chip">MPU6050</span>
+          </div>
+          <a class="repo-link repo-link-li" href="https://www.linkedin.com/in/shakthiprakashj/details/projects/" target="_blank" rel="noopener"><span class="beacon"></span>View on LinkedIn <span class="arrow">→</span></a>
+        </article>
+
+        <article class="project-card glass-card reveal d2" data-cat="robotics">
+          <div class="project-top">
+            <span class="project-emoji">🚗</span>
+            <div class="project-links"><span class="src-badge mono">LinkedIn</span></div>
+          </div>
+          <h3 class="project-title">Autonomous Vehicle with Inductive Charging</h3>
+          <p class="project-desc">
+            Prototype autonomous vehicle using <strong>line-follower localisation</strong> with IR sensors,
+            <strong>ultrasonic obstacle avoidance</strong>, and an <strong>inductive charging</strong>
+            mechanism for wireless power transfer.
+          </p>
+          <div class="project-metric mono">May – Jun 2021 · Easwari Engineering College</div>
+          <div class="chips">
+            <span class="chip">Arduino</span><span class="chip">IR Sensors</span><span class="chip">Ultrasonic</span><span class="chip">Inductive Charging</span>
+          </div>
+          <a class="repo-link repo-link-li" href="https://www.linkedin.com/in/shakthiprakashj/details/projects/" target="_blank" rel="noopener"><span class="beacon"></span>View on LinkedIn <span class="arrow">→</span></a>
+        </article>
+
+      </div>
+
+      <div class="projects-footer reveal">
+        <a class="btn btn-outline" href="https://github.com/ShakthiPrakashJ?tab=repositories" target="_blank" rel="noopener">View all repositories →</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/shakthiprakashj/details/projects/" target="_blank" rel="noopener">View all projects on LinkedIn →</a>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <h2 class="section-title reveal"><span class="section-index mono">04.</span> Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="glass-card">
+            <span class="timeline-date mono">Mar 2026 — Jul 2026</span>
+            <h3>WIL Intern — Artificial Intelligence</h3>
+            <p class="timeline-org">Search Sensei · Melbourne, Victoria, Australia</p>
+            <p>
+              Work Integrated Learning placement in the final semester of my Master of AI at RMIT,
+              hosted by <strong>Search Sensei AI Pty Ltd</strong>. Built a multi-agent conversational
+              assistant scoped around banking products: keyword-first orchestrator with LLM fallback,
+              per-domain FAISS indexes, local RAG (MiniLM + Gemma via Ollama), Streamlit UI with
+              response-time instrumentation, and latency optimisations (token limits, parallel agents,
+              cached routing). Placement prototype using cleaned public website content.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item reveal d1">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="glass-card">
+            <span class="timeline-date mono">Jan 2023</span>
+            <h3>Student Internship — Tech Mahindra Ltd</h3>
+            <p class="timeline-org">Chennai, Tamil Nadu, India · On-site</p>
+            <p>
+              Project for <strong>SBI Internet Banking (INB)</strong>: developed a Python signature-
+              verification program with a GUI to compare two signatures, helping detect forgery and
+              confirm the authenticity of customer e-signatures.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item reveal d2">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="glass-card">
+            <span class="timeline-date mono">Jan — Feb 2023</span>
+            <h3>Industrial Support Course — Module 3: ABB Robots &amp; RobotStudio</h3>
+            <p class="timeline-org">Prag Robotics · Chennai, Tamil Nadu, India · On-site</p>
+            <p>
+              Hands-on training jogging and programming <strong>ABB IRB 1200</strong> using the teach
+              pendant. Simulated different ABB robot arms in <strong>ABB RobotStudio</strong>.
+              Offered by Easwari Engineering College in collaboration with Prag Robotics.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item reveal d3">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="glass-card">
+            <span class="timeline-date mono">Oct — Nov 2022</span>
+            <h3>Industrial Support Course — Module 2: AI with Machine Learning</h3>
+            <p class="timeline-org">Prag Robotics · Chennai, Tamil Nadu, India · On-site</p>
+            <p>
+              Learned how AI collaborates with machine learning; performed regression and
+              <strong>face recognition using SVM</strong> in Jupyter Notebook. Also explored
+              <strong>Nvidia Jetbots</strong>.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item reveal d4">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="glass-card">
+            <span class="timeline-date mono">Jul — Aug 2022</span>
+            <h3>Industrial Support Course — Module 1: CoppeliaSim</h3>
+            <p class="timeline-org">Prag Robotics · Chennai, Tamil Nadu, India · On-site</p>
+            <p>
+              Worked on robot coordinates in <strong>CoppeliaSim</strong> simulation software and
+              developed an autonomous vehicle with object detection in simulation.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item reveal d5">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="glass-card">
+            <span class="timeline-date mono">Mar 2022</span>
+            <h3>Smart India Hackathon 2022</h3>
+            <p class="timeline-org">Chennai, Tamil Nadu, India</p>
+            <p>
+              Presented an idea on workwear with embedded sensors to monitor workers and environmental
+              conditions. <strong>Shortlisted among 15 teams</strong> at the college level.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="section-footer reveal">
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/shakthiprakashj/details/experience/" target="_blank" rel="noopener">View full experience on LinkedIn →</a>
+      </div>
+    </section>
+
+    <!-- ============ RESEARCH ============ -->
+    <section class="section" id="research">
+      <h2 class="section-title reveal"><span class="section-index mono">05.</span> Research</h2>
+
+      <h3 class="subsection-title reveal">Publications</h3>
+      <div class="research-grid">
+        <article class="glass-card research-card reveal">
+          <span class="research-type mono">Springer · ICCIDS 2024</span>
+          <h3>Noise Removal of Low Dose CT Liver Images Using Improved Discrete Wavelet Transform</h3>
+          <p class="research-meta">7th ICCIDS · Issued Feb 2024</p>
+          <p>Presented and published a paper on denoising low-dose CT liver images with an improved discrete wavelet transform pipeline.</p>
+          <a class="repo-link repo-link-li" href="https://www.linkedin.com/in/shakthiprakashj/details/publications/" target="_blank" rel="noopener"><span class="beacon"></span>Show publication <span class="arrow">→</span></a>
+        </article>
+
+        <article class="glass-card research-card reveal d1">
+          <span class="research-type mono">IEEE · Scopus-indexed</span>
+          <h3>Smart Embedded Design for Android Application Based Control of Self Balancing Robot</h3>
+          <p class="research-meta">IEEE AICERA: ICIS 2023 · Issued Nov 2023</p>
+          <p>
+            The very first <strong>Scopus-indexed IEEE conference publication</strong> by me and my
+            co-authors from the first batch (2020–2024) of the Robotics and Automation department,
+            Easwari Engineering College, Chennai.
+          </p>
+          <a class="repo-link repo-link-li" href="https://www.linkedin.com/in/shakthiprakashj/details/publications/" target="_blank" rel="noopener"><span class="beacon"></span>Show publication <span class="arrow">→</span></a>
+        </article>
+      </div>
+
+      <h3 class="subsection-title reveal">Patents</h3>
+      <div class="research-grid">
+        <article class="glass-card research-card reveal">
+          <span class="research-type mono">Issued · Jan 2025</span>
+          <h3>3D Printed Nerf Loaded Turret Control Using Bluetooth Module</h3>
+          <p class="research-meta mono">Patent No. 202441102556 A</p>
+          <p>Issued patent for a Bluetooth-controlled 3D-printed Nerf-loaded turret system.</p>
+          <a class="repo-link repo-link-li" href="https://www.linkedin.com/in/shakthiprakashj/details/patents/" target="_blank" rel="noopener"><span class="beacon"></span>View patent <span class="arrow">→</span></a>
+        </article>
+
+        <article class="glass-card research-card reveal d1">
+          <span class="research-type mono">Issued · Oct 2024</span>
+          <h3>Affordable and Compact Data Acquisition Module Design for Lab-Scale Measurement Systems</h3>
+          <p class="research-meta mono">Patent No. 202441071233 A</p>
+          <p>Issued patent for a low-cost, compact data-acquisition module tailored to lab-scale measurement workflows.</p>
+          <a class="repo-link repo-link-li" href="https://www.linkedin.com/in/shakthiprakashj/details/patents/" target="_blank" rel="noopener"><span class="beacon"></span>View patent <span class="arrow">→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ HONORS & AWARDS ============ -->
+    <section class="section" id="awards">
+      <h2 class="section-title reveal"><span class="section-index mono">06.</span> Honors &amp; Awards</h2>
+      <div class="awards-grid">
+        <article class="glass-card award-card reveal">
+          <span class="award-rank mono">🥇 1st Place</span>
+          <h3>RMIT BRIGHT Idea Competition</h3>
+          <p class="award-meta">Culture-driven Cyber Cluster · Issued Sep 2024</p>
+          <p>Won first place in the RMIT Bright Idea Cyber Security Competition.</p>
+        </article>
+
+        <article class="glass-card award-card reveal d1">
+          <span class="award-rank mono">📄 Published</span>
+          <h3>Springer ICCIDS 2024</h3>
+          <p class="award-meta">7th ICCIDS · Issued Feb 2024</p>
+          <p>Presented and published a paper on noise removal of low-dose CT liver images using improved discrete wavelet transform.</p>
+        </article>
+
+        <article class="glass-card award-card reveal d2">
+          <span class="award-rank mono">📄 Published</span>
+          <h3>IEEE AICERA: ICIS 2023</h3>
+          <p class="award-meta">Scopus-indexed · Issued Nov 2023</p>
+          <p>Presented and published a paper on smart embedded design for Android application based control of self balancing robot.</p>
+        </article>
+
+        <article class="glass-card award-card reveal">
+          <span class="award-rank mono">🥈 2nd Place</span>
+          <h3>INNOVATIO 2023</h3>
+          <p class="award-meta">Hindustan Institute of Technology &amp; Science · Mar 2023</p>
+          <p>Won 2nd place in project presentation for “Self-Balancing Robot”.</p>
+        </article>
+
+        <article class="glass-card award-card reveal d1">
+          <span class="award-rank mono">🥉 3rd Place</span>
+          <h3>SAE Project Day 2023</h3>
+          <p class="award-meta">SAE Easwari Engineering College · Feb 2023</p>
+          <p>Won 3rd place in project presentation for “Self-Balancing Robot”.</p>
+        </article>
+
+        <article class="glass-card award-card reveal d2">
+          <span class="award-rank mono">🏅 4th Place</span>
+          <h3>Youth Ideathon 2023</h3>
+          <p class="award-meta">Dept. of IT, Easwari Engineering College · Mar 2023</p>
+          <p>Won 4th place for presenting an idea and prototype on heart rate, body temperature tracker and intimator chain for elderly people.</p>
+        </article>
+      </div>
+      <div class="section-footer reveal">
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/shakthiprakashj/details/honors/" target="_blank" rel="noopener">View all honors on LinkedIn →</a>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+      <h2 class="section-title reveal"><span class="section-index mono">07.</span> Education</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="glass-card">
+            <span class="timeline-date mono">Jul 2024 — Jul 2026</span>
+            <h3>Master of Artificial Intelligence</h3>
+            <p class="timeline-org">RMIT University · Melbourne, Australia · GPA 3.2 / 4</p>
+            <p>
+              Coursework spanning machine learning, deep learning, autonomous robotics, NLP, and
+              advanced programming for data science — every major project shipped as a public,
+              fully documented repository.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item reveal d1">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="glass-card">
+            <span class="timeline-date mono">Oct 2020 — Apr 2024</span>
+            <h3>B.E. Robotics and Automation</h3>
+            <p class="timeline-org">Easwari Engineering College (SRM Group) · Chennai, India · CGPA 8.8 / 10</p>
+            <p>
+              First graduating batch of the Robotics and Automation department. Hands-on with ABB
+              industrial robots, embedded systems, simulation tooling, and competition-driven project
+              work from day one.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact-section" id="contact">
+      <h2 class="section-title reveal"><span class="section-index mono">08.</span> Get In Touch</h2>
+      <p class="contact-blurb reveal">
+        I'm currently open to AI, machine learning, and robotics opportunities in Melbourne and beyond.
+        Whether you want to talk about a role, a project, or just robots that actually work in the
+        real world — my inbox is open.
+      </p>
+      <div class="contact-actions reveal d1">
+        <a class="btn btn-primary btn-lg" href="https://www.linkedin.com/in/shakthiprakashj/" target="_blank" rel="noopener">
+          <span class="li-badge li-badge-dark"><svg viewBox="0 0 24 24" width="13" height="13" fill="#0A66C2"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></span>
+          Connect on LinkedIn
+        </a>
+        <a class="btn btn-outline btn-lg" href="https://github.com/ShakthiPrakashJ" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          Follow on GitHub
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="mono">Designed &amp; built by Shakthi Prakash Jayashankar · © <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
